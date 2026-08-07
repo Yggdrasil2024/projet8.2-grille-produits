@@ -203,6 +203,24 @@ footer {
   transition: var(--transition);
 }
 
+.card button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid transparent;
+  font-size: 1rem;
+  padding: 0.4rem;
+  background-color: var(--vert-accent);
+  border-radius: var(--radius-md);
+  color: white;
+  transition: var(--transition);
+}
+
+.card button:hover {
+   background-color: var(--vert-hover);
+}
+
 .card:hover {
   transform: translateY(-6px);
   box-shadow: var(--ombre);

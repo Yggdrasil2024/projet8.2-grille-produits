@@ -273,6 +273,9 @@ const returnCatalog = (catalog) => {
                   ${item.reduction ? `<span class="product-former-price">${currencyFormat(Number((item.price / 0.9).toFixed(2)), "fr-FR", "EUR")}</span>` : ""}
                   <span class="product-price">${currencyFormat(item.price, "fr-FR", "EUR")}</span>
                 </div>
+                <button class="btn-panier">
+        <i class="fa-solid fa-cart-shopping"></i> Ajouter au panier
+    </button>
             </div>
         </article>`;
   }
