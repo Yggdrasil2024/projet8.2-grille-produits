@@ -13,7 +13,8 @@ let catalog = [
     price: 3.5,
     category: "fruits",
     stock: 20,
-    image: "https://placehold.co/400",
+    image:
+      "https://upload.wikimedia.org/wikipedia/commons/a/a4/Mangues_Jos%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
     reduction: false,
   },
   {
@@ -22,7 +23,8 @@ let catalog = [
     price: 4.2,
     category: "fruits",
     stock: 0,
-    image: "https://placehold.co/400",
+    image:
+      "https://www.alexetalex.com/wp-content/uploads/2019/09/87789559_s.jpg",
     reduction: false,
   },
   {
@@ -31,7 +33,8 @@ let catalog = [
     price: 1.8,
     category: "legumes",
     stock: 50,
-    image: "https://placehold.co/400",
+    image:
+      "https://iod.keplrstatic.com/api/c_fill,dpr_auto,g_north,f_auto,q_70,w_1100/mon_marche/7861_Manioc.jpg",
     reduction: false,
   },
   {
@@ -40,7 +43,8 @@ let catalog = [
     price: 2.1,
     category: "legumes",
     stock: 35,
-    image: "https://placehold.co/400",
+    image:
+      "https://enviesdafrique.fr/wp-content/uploads/2023/03/shutterstock_344153543-scaled-1-scaled.jpg",
     reduction: false,
   },
   {
@@ -49,7 +53,8 @@ let catalog = [
     price: 6.5,
     category: "epicerie",
     stock: 15,
-    image: "https://placehold.co/400",
+    image:
+      "https://upload.wikimedia.org/wikipedia/commons/1/16/Palm_Oils_-_outer_pulp_vs_kernel_from_African_Oil_Palm_-_Elaeis_guineenisis.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     reduction: false,
   },
   {
@@ -58,7 +63,8 @@ let catalog = [
     price: 1.5,
     category: "epicerie",
     stock: 100,
-    image: "https://placehold.co/400",
+    image:
+      "https://www.engrainetoi.com/2983-large_default/graines-piment-de-thailande-piment-oiseau-pepper-hot-seeds.jpg",
     reduction: false,
   },
   {
@@ -67,7 +73,8 @@ let catalog = [
     price: 3.9,
     category: "fruits",
     stock: 12,
-    image: "https://placehold.co/400",
+    image:
+      "https://iod.keplrstatic.com/api/c_fill,dpr_auto,g_north,f_auto,q_70,w_1100/mon_marche/5135_L_ANANAS_PAIN_DE_SUCRE.jpg",
     reduction: false,
   },
   {
@@ -76,7 +83,8 @@ let catalog = [
     price: 2.3,
     category: "legumes",
     stock: 0,
-    image: "https://placehold.co/400",
+    image:
+      "https://images.radio-canada.ca/q_auto,w_991/v1/alimentation/ingredient/16x9/ingredient-patate-douce.jpg",
     reduction: false,
   },
   {
@@ -85,7 +93,8 @@ let catalog = [
     price: 2.8,
     category: "epicerie",
     stock: 40,
-    image: "https://placehold.co/400",
+    image:
+      "https://cache.marieclaire.fr/data/photo/w1000_c17/cuisine/4p/photo-de-lait-de-coco-1.webp",
     reduction: false,
   },
   {
@@ -94,7 +103,8 @@ let catalog = [
     price: 3.1,
     category: "fruits",
     stock: 18,
-    image: "https://placehold.co/400",
+    image:
+      "https://blog.mon-marche.fr/wp-content/uploads/2021/08/Sans-titre-28.jpg",
     reduction: false,
   },
   {
@@ -103,7 +113,8 @@ let catalog = [
     price: 5.5,
     category: "fruits",
     stock: 8,
-    image: "https://placehold.co/400",
+    image:
+      "https://www.croq-kilos.com/sites/default/files/styles/800px/public/2025-03/30396-1197-les-bienfaits-du-corossol-un-fruit-aux-vertus-exceptionnelles.webp",
     reduction: false,
   },
   {
@@ -112,7 +123,8 @@ let catalog = [
     price: 2.0,
     category: "legumes",
     stock: 60,
-    image: "https://placehold.co/400",
+    image:
+      "https://ethnoplants.com/3582-large_default/musa-paradisiaca-banane-plantain-graines.jpg",
     reduction: false,
   },
   {
@@ -121,7 +133,8 @@ let catalog = [
     price: 2.9,
     category: "legumes",
     stock: 25,
-    image: "https://placehold.co/400",
+    image:
+      "https://www.maceo-groupe.fr/wp-content/uploads/2023/07/TAS_IGNAMES-800x800.jpg",
     reduction: false,
   },
   {
@@ -130,7 +143,8 @@ let catalog = [
     price: 8.9,
     category: "epicerie",
     stock: 30,
-    image: "https://placehold.co/400",
+    image:
+      "https://www.lessecretsduchef.be/38250-thickbox_default/gousses-de-vanille-de-madagascar-bio-3-pcs.jpg",
     reduction: false,
   },
   {
@@ -139,7 +153,7 @@ let catalog = [
     price: 3.2,
     category: "epicerie",
     stock: 0,
-    image: "https://placehold.co/400",
+    image: "https://www.biovie.fr/1929-pdt_540/baton-cannelle-bio-200g.webp",
     reduction: false,
   },
   {
@@ -148,7 +162,7 @@ let catalog = [
     price: 4.8,
     category: "fruits",
     stock: 14,
-    image: "https://placehold.co/400",
+    image: "https://m.media-amazon.com/images/I/81F6bQaa2NL._SX450_.jpg",
     reduction: false,
   },
   {
@@ -157,7 +171,8 @@ let catalog = [
     price: 3.0,
     category: "legumes",
     stock: 10,
-    image: "https://placehold.co/400",
+    image:
+      "https://www.maceo-groupe.fr/wp-content/uploads/2022/08/Fruit-A-Pain-astuce-du-chef-leriche-maceo-800x590.jpg",
     reduction: false,
   },
   {
@@ -166,7 +181,8 @@ let catalog = [
     price: 4.5,
     category: "epicerie",
     stock: 22,
-    image: "https://placehold.co/400",
+    image:
+      "https://monin.ch/wp-content/uploads/2022/07/Monin-Sirup-Zitronengras_1000x1500.jpg",
     reduction: false,
   },
   {
@@ -175,7 +191,8 @@ let catalog = [
     price: 2.7,
     category: "fruits",
     stock: 0,
-    image: "https://placehold.co/400",
+    image:
+      "https://www.jaimefruitsetlegumes.ca/wp-content/uploads/2019/09/carambole-e1634827041650-700x700.jpg",
     reduction: false,
   },
   {
@@ -184,7 +201,8 @@ let catalog = [
     price: 3.8,
     category: "epicerie",
     stock: 45,
-    image: "https://placehold.co/400",
+    image:
+      "https://res.cloudinary.com/dtmpnntnf/image/fetch/c_limit,w_1920/f_webp/q_auto/v1/https://cuisinez.tele.quebec/Images/img/ea147728-dec2-4100-8937-bce4a429dd18/aad21422-3c48-4bee-97b8-ec22ade715bd/32a067eb-45d1-418c-97b5-0f07c08558e5.jpg%3Fts%3D1659718182",
     reduction: false,
   },
 ];
