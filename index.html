@@ -10,19 +10,83 @@
 
 <body>
     <header class="entete">
-        <h1>Calculateur d'IMC</h1>
-        <p class="sous-titre">Semaine 7 — Projet débutant</p>
+        <h1>catalogue produits</h1>
+        <p class="sous-titre">Semaine 8 — Projet intermediaire</p>
     </header>
     <main>
         <section class="carte">
-            <h2>Résultats</h2>
+
+            <h2>catalogue de nos produits</h2>
+            <div id="ecart-synthese" class="ecart-synthese">
+            </div>
+            <div class="filter-bar">
+                <p>filters:</p>
+                <div class="filters">
+                    <input type="checkbox" name="category" id="category">
+                    <label for="category">categories</label>
+                    <form id="categories">
+                        <div class="form-fiel-container">
+                            <input type="checkbox" name="category" id="tous" value="tous">
+                            <label for="tous">Tous</label>
+                        </div>
+
+                        <div class="form-fiel-container">
+                            <input type="checkbox" name="category" id="fruits" value="fruits">
+                            <label for="fruits">Fruits</label>
+                        </div>
+
+                        <div class="form-fiel-container">
+                            <input type="checkbox" name="category" id="legumes" value="legumes">
+                            <label for="legumes">Légumes</label>
+                        </div>
+
+                        <div class="form-fiel-container">
+                            <input type="checkbox" name="category" id="epicerie" value="epicerie">
+                            <label for="epicerie">Épicerie</label>
+                        </div>
+                    </form>
+
+                    <input type="checkbox" name="price" id="price">
+                    <label for="price">price</label>
+                    <form id="price">
+                        <div class="form-fiel-container">
+                            <input type="checkbox" name="price" id="sold" value="sold">
+                            <label for="sold">sold</label>
+                        </div>
+                        <div class="form-fiel-container">
+                            <input type="checkbox" name="price" id="price-under-2" value="under-2">
+                            <label for="price-under-2">Moins de 2 €</label>
+                        </div>
+
+                        <div class="form-fiel-container">
+                            <input type="checkbox" name="price" id="price-over-2" value="over-2">
+                            <label for="price-over-2">Plus de 2 €</label>
+                        </div>
+                    </form>
+                </div>
+            </div>
             <div id="sortie"><!-- le JavaScript écrit ici --></div>
         </section>
+        <!--
+        <article class="card">
+            <div class="badges"><span class="reduction-badge"></span><span class="stock-badge"></span></div>
+
+            <img class="card-img" src="" alt="image de ">
+            <div class="card-body">
+                <span class="categorie"></span>
+                <h3 class="product-name"></h3>
+                <div class="card-prices">
+                    <p class="product-former-price"></p>
+                    <p class="product-price"></p>
+                </div>
+            </div>
+        </article>
+        -->
     </main>
     <footer class="pied">
         <p>Akieni Academy — Cohorte 2 — 2026</p>
     </footer>
-    <script src="script.js"></script>
+    <script src="catalogue.js"></script>
 </body>
 
 </html>

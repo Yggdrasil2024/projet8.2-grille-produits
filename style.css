@@ -27,8 +27,9 @@ body {
   background: var(--carte);
   border-radius: var(--rayon);
   padding: 1.5rem;
-  max-width: 640px;
+  max-width: 950px;
   margin: 0 auto;
+  margin-inline: clamp(10px, 40px, auto);
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 @media (min-width: 768px) {
@@ -36,3 +37,26 @@ body {
     padding: 2rem;
   }
 }
+
+
+
+.card {
+  aspect-ratio: 1/1;
+}
+
+.card-img {
+  width: clamp(246px, 100%, 100%);
+  aspect-ratio: 1/1;
+}
+
+#sortie {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.product-former-price {
+  text-decoration: line-through;
+}
+
+
