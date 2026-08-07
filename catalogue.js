@@ -261,12 +261,13 @@ const returnCatalog = (catalog) => {
   for (const item of catalog) {
     renderedCatalog += `<article class="card">
             <div class="badges">
-              ${item.reduction ? '<span class="reduction-badge">-10%</span>' : ""}
-              ${item.stock === 0 ? '<span class="stock-badge">rupture de stock</span>' : ""}
+              ${item.reduction ? '<span class="badge reduction-badge">-10%</span>' : ""}
+              ${item.stock === 0 ? '<span class="badge stock-badge">rupture de stock</span>' : ""}
             </div>
+
             <img class="card-img" src="${item.image}" alt="image de ${item.name}">
             <div class="card-body">
-                <span class="badge categorie">${item.category}</span>
+                <span class="badge ${item.category} categorie">${item.category}</span>
                 <h3 class="product-name">${item.name}</h3>
                 <div class="card-prices">
                   ${item.reduction ? `<span class="product-former-price">${currencyFormat(Number((item.price / 0.9).toFixed(2)), "fr-FR", "EUR")}</span>` : ""}
@@ -314,8 +315,8 @@ const reduce = (catalog) => {
 const afficherEcartSynthese = (catalog) => {
   const ecartSynthese = document.querySelector("#ecart-synthese");
   const total = reduce(catalog);
-  ecartSynthese.innerHTML += `<p>produits affichés: ${catalog.length}</p>
-          <p>valeurs totales du stock: ${currencyFormat(total, "fr-FR", "EUR")}</p>`;
+  ecartSynthese.innerHTML += `<p>produits affichés: <span>${catalog.length}</span></p>
+          <p>valeurs totales du stock: <span>${currencyFormat(total, "fr-FR", "EUR")}</span></p>`;
 };
 
 /**
@@ -336,5 +337,5 @@ const catalog2 = filterByPrice(catalog, 2);
 const catalog3 = discount(catalog);
 
 //affichage du catalogue
-afficher(returnCatalog(sortCard(catalog2, true)));
-afficherEcartSynthese(catalog2);
+afficher(returnCatalog(sortCard(catalog3, true)));
+afficherEcartSynthese(catalog3);
